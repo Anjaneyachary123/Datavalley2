@@ -81,7 +81,7 @@ function Navbar() {
 
   return ( 
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark px-4 fixed-top" style={{ height: '80px' }} ref={navbarRef}> 
-      <NavLink to="/" className="navbar-brand" onClick={handleNavClick}>🛍️ LocalShopConnect</NavLink> 
+      <NavLink to="/" className="navbar-brand" onClick={handleNavClick}>🛍️ EcoMart</NavLink> 
       <button 
         className="navbar-toggler" 
         type="button" 
